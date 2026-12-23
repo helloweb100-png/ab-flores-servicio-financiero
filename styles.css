@@ -171,6 +171,8 @@ body.ready .h1 .w>span{transform:none;transition:transform 1s var(--ease) calc(v
 .tel-num small{font:500 .62rem var(--f-m);letter-spacing:.12em;text-transform:uppercase;color:var(--tx2)}
 .micro{display:flex;align-items:center;gap:.5rem;font-size:.88rem;color:var(--tx2);margin-top:1.1rem}
 .micro .ck{width:20px;height:20px;color:var(--green-t);stroke-width:3}
+.micro-dir{align-items:flex-start;margin-top:.55rem;font-weight:600;font-size:.95rem;line-height:1.35;color:var(--blue-d)}
+.micro-dir .ck{flex:none;margin-top:.05rem;stroke-width:2}
 .mini{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid rgba(31,75,191,.15)}
 .mini li{display:grid;gap:.1rem}
 .mini b{font-size:1.7rem;color:var(--blue);line-height:1}
